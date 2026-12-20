@@ -1,0 +1,8 @@
+/build/
+*.jks
+*.p12
+*.keystore
+*.pem
+.env*
+*.idsig
+__pycache__/
