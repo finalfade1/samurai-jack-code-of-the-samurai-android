@@ -1,0 +1,26 @@
+Samurai Jack HD v0.2.1 · background rendering
+Original SWF, unchanged
+0f419c4f8213cdf5d9d275c0de29746877b4d100cc80bac37c76a0cb6a34bec3  assets/game/jack.swf
+APK
+96d72c1c36f71527b23379801369cf6e98bc7b37d3fc514302cc766725404c54  build/Samurai-Jack-HD-v0.2.1.apk
+Android signing scheme v3 verified. Same package and signing certificate as v0.2.0, version code 3.
+Geometry sweep across 8,722 layouts
+failures 0
+Local Chromium test using the APK payload
+Loaded {'width': 432, 'height': 330, 'frameRate': 30, 'numFrames': 63, 'swfVersion': 6, 'backgroundColor': '#000000', 'isActionScript3': False, 'uncompressedLength': 2117673}
+Touch, weapons, cancellation, pause and volume passed. Peak audio 0.5650635361671448
+Eight layouts passed
+Passed web payload tests. Test installation, sound and lifecycle on a physical Android device separately.
+Render checks at 3× device density (preset, measured buffer, active reconstruction, playing)
+Initial ['HD', '2178 × 1665', False]
+HD ['HD', '2178 × 1665', False, True]
+Original ['Original', '1452 × 1110', False, True]
+Ultra ['Ultra', '3840 × 2934', True, True]
+Ultra texture ['6160 × 3192', 1]
+Ultra ['Ultra', '3840 × 2934', True, True]
+HD ['HD', '2559 × 1956', True, True]
+HD texture ['4620 × 2394', 2]
+Original ['Original', '2232 × 1704', False, True]
+Original ['Original', '2232 × 1704', False, True]
+Graphics mode switching, stage bounds, live resize and persistence passed.
+The texture log lists dimensions and number of cache builds. First stage checked including WebGL error and reuse across resize. Device performance, installation and thermal behavior still require Android hardware.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Samurai Jack · Code of the Samurai</title>
+<link rel="stylesheet" href="play.css">
+<script defer src="ruffle/ruffle.js"></script>
+<script defer src="graphics.js"></script>
+<script defer src="play.js"></script>
+</head>
+<body>
+<main id="field">
+  <div id="stage"></div>
+  <div id="load"><span>侍</span><b>CODE OF THE SAMURAI</b><small id="status">Drawing the blade…</small></div>
+  <div id="keys">
+    <button id="menu" class="tool" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button>
+    <button id="gear" class="tool" aria-label="Weapons"><svg viewBox="0 0 40 40"><path fill-rule="evenodd" d="M18 13 37 3 27 21 37 37 21 27 3 37 13 20 3 3ZM20 16a4 4 0 1 0 .01 0"/></svg></button>
+    <div id="pad">
+      <div class="padKey" id="left"><svg viewBox="0 0 48 48"><path d="M34 6 8 24l26 18-5-18Z"/></svg></div>
+      <div class="padKey" id="right"><svg viewBox="0 0 48 48"><path d="m14 6 26 18-26 18 5-18Z"/></svg></div>
+      <div class="padKey" id="down"><svg viewBox="0 0 48 48"><path d="M6 12 24 38l18-26-18 5Z"/></svg></div>
+    </div>
+    <button class="act" id="special" aria-label="Use selected weapon" hidden></button>
+    <button class="act" id="jump"><svg viewBox="0 0 48 48"><path d="M3 29 24 4l21 25-17-10-4 26-4-26Z"/></svg><span>JUMP</span></button>
+    <button class="act" id="strike"><svg viewBox="0 0 48 48"><path d="M13 30Q31 17 43 3 38 17 18 35ZM8 29l3-3 12 13-3 3ZM3 41l9-9 5 5-10 9Z"/></svg><span>ATTACK</span></button>
+  </div>
+</main>
+<div id="sheet" hidden><section role="dialog" aria-modal="true" aria-labelledby="title">
+  <h2 id="title"></h2><div id="choices"></div>
+</section></div>
+</body></html>
